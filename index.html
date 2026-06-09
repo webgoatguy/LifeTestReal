@@ -963,11 +963,11 @@ canvas.addEventListener('mouseleave',e=>{
 },true);
 
 // ── Pattern copy / paste ───────────────────────────────────────────────────────
-// Format: "CA27v1 x,y:TYPE[:PARAM] x,y:TYPE[:PARAM] ..."
+// Format: "CA27v2 x,y:TYPE[:PARAM] x,y:TYPE[:PARAM] ..."
 // TYPE codes: N=neutral G=glue M=move C=converter R=rotator
 // PARAM: direction for M/C (U/D/L/R), rotation for R (cw/ccw)
 
-const PATTERN_HEADER='CA27v1';
+const PATTERN_HEADER='CA27v2';
 const DIR_ENC={up:'U',down:'D',left:'L',right:'R'};
 const DIR_DEC={U:'up',D:'down',L:'left',R:'right'};
 
